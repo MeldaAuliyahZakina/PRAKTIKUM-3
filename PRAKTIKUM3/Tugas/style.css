@@ -1,0 +1,68 @@
+/* Reset default */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Layout utama: menu kiri + konten kanan */
+main {
+    display: flex;
+    min-height: 400px;
+}
+
+/* Menu di kiri */
+aside {
+    width: 20%;
+    background: #075841;
+    padding: 15px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+aside li {
+    margin: 15px 0;
+}
+
+aside a {
+    text-decoration: none;
+    color: #000;
+    display: block;
+    padding: 5px;
+    transition: background 0.3s;
+}
+
+aside a:hover {
+    background: #bbb;
+}
+
+/* Konten di kanan */
+section {
+    flex: 1;
+    background: #e1e4e3;
+    padding: 20px;
+    color: #000;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #05110e;
+    color: white;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
